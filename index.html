@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KB Perfume — discover a fragrance that becomes your signature.">
+  <title>KB Perfume | A Fragrance That Becomes Your Signature</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home"><span class="logo-mark">KB</span><span>KB <b>PERFUME</b></span></a>
+    <nav>
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">THE ART OF FRAGRANCE</p>
+        <h1>A fragrance that<br><em>becomes your signature.</em></h1>
+        <p>Discover beautiful scents for every mood, every moment, and every version of you.</p>
+        <a class="button" href="#shop">Explore the collection</a>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-placeholder">Add your perfume banner image or video below</div>
+      </div>
+    </section>
+
+    <section class="intro section" id="about">
+      <p class="eyebrow">WELCOME TO KB PERFUME</p>
+      <h2>Make every moment memorable</h2>
+      <p>At KB Perfume, we believe fragrance is more than a scent — it is an expression of personality and style. Explore our collection and find the fragrance that feels like you.</p>
+    </section>
+
+    <section class="section shop" id="shop">
+      <div class="section-title">
+        <div><p class="eyebrow">OUR COLLECTION</p><h2>Find your signature scent</h2></div>
+        <p>Explore our featured fragrances.</p>
+      </div>
+      <div class="filters" aria-label="Filter products">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="men">Men</button>
+        <button class="filter" data-filter="women">Female</button>
+        <button class="filter" data-filter="unisex">Unisex</button>
+      </div>
+      <div class="products">
+        <article class="product" data-category="men">
+          <div class="product-image"><img alt="Men's perfume" hidden><span class="placeholder">Add product photo</span></div>
+          <p class="category">MEN</p><h3>Perfume Name 01</h3><p class="description">Add a short description of this fragrance.</p>
+          <label class="upload">Upload product photo<input type="file" accept="image/*" class="image-upload"></label>
+          <p class="price">Add price</p>
+        </article>
+        <article class="product" data-category="women">
+          <div class="product-image"><img alt="Female perfume" hidden><span class="placeholder">Add product photo</span></div>
+          <p class="category">FEMALE</p><h3>Perfume Name 02</h3><p class="description">Add a short description of this fragrance.</p>
+          <label class="upload">Upload product photo<input type="file" accept="image/*" class="image-upload"></label>
+          <p class="price">Add price</p>
+        </article>
+        <article class="product" data-category="unisex">
+          <div class="product-image"><img alt="Unisex perfume" hidden><span class="placeholder">Add product photo</span></div>
+          <p class="category">UNISEX</p><h3>Perfume Name 03</h3><p class="description">Add a short description of this fragrance.</p>
+          <label class="upload">Upload product photo<input type="file" accept="image/*" class="image-upload"></label>
+          <p class="price">Add price</p>
+        </article>
+        <article class="product" data-category="men">
+          <div class="product-image"><img alt="Men's perfume" hidden><span class="placeholder">Add product photo</span></div>
+          <p class="category">MEN</p><h3>Perfume Name 04</h3><p class="description">Add a short description of this fragrance.</p>
+          <label class="upload">Upload product photo<input type="file" accept="image/*" class="image-upload"></label>
+          <p class="price">Add price</p>
+        </article>
+        <article class="product" data-category="women">
+          <div class="product-image"><img alt="Female perfume" hidden><span class="placeholder">Add product photo</span></div>
+          <p class="category">FEMALE</p><h3>Perfume Name 05</h3><p class="description">Add a short description of this fragrance.</p>
+          <label class="upload">Upload product photo<input type="file" accept="image/*" class="image-upload"></label>
+          <p class="price">Add price</p>
+        </article>
+        <article class="product" data-category="unisex">
+          <div class="product-image"><img alt="Unisex perfume" hidden><span class="placeholder">Add product photo</span></div>
+          <p class="category">UNISEX</p><h3>Perfume Name 06</h3><p class="description">Add a short description of this fragrance.</p>
+          <label class="upload">Upload product photo<input type="file" accept="image/*" class="image-upload"></label>
+          <p class="price">Add price</p>
+        </article>
+        <article class="product" data-category="men">
+          <div class="product-image"><img alt="Men's perfume" hidden><span class="placeholder">Add product photo</span></div>
+          <p class="category">MEN</p><h3>Perfume Name 07</h3><p class="description">Add a short description of this fragrance.</p>
+          <label class="upload">Upload product photo<input type="file" accept="image/*" class="image-upload"></label>
+          <p class="price">Add price</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <p class="eyebrow">VISUAL STORIES</p><h2>Our fragrance in focus</h2>
+      <p class="section-intro">Add a promotional video or more photos of your perfumes.</p>
+      <div class="media-tools">
+        <label class="button secondary">Choose a video<input type="file" accept="video/*" id="video-upload"></label>
+        <label class="button secondary">Choose a photo<input type="file" accept="image/*" id="gallery-upload"></label>
+      </div>
+      <div id="video-preview" class="video-preview"><span>Your video preview will appear here.</span></div>
+      <div id="gallery-preview" class="gallery-grid"></div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p><h2>Find your next favourite fragrance</h2>
+      <p>Contact KB Perfume for product information and orders.</p>
+      <a class="button" href="mailto:hello@example.com">Contact us</a>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="#home">KB PERFUME</a><p>Elegance in every drop.</p><small>© <span id="year"></span> KB Perfume. All rights reserved.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
